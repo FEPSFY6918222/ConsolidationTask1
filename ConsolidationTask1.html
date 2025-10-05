@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Alert Input</title>
+  </head>
+  <body>
+    <input type="text" id="text" name="text">
+    <button type="button">Click Here</button>
+
+    <script>
+      var input = document.getElementById("textInput");
+      var button = document.getElementById("alertButton");
+
+      function showAlert() {
+        var inputText = input.value;
+        alert("You entered: " + inputText);
+      }
+      button.addEventListener("click", showAlert);
+    </script>
+  </body>
+</html>
